@@ -1,0 +1,23 @@
+name: Switch to next skin
+on:
+  workflow_dispatch: {}                     # manual only: click Run, no inputs needed
+permissions: { contents: write }
+concurrency: { group: daily-skin }          # same lock as the auto rotation -> safe handoffs
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Advance to next skin
+        run: python3 daily_skin.py --next
+      - name: Commit if changed
+        run: |
+          git config user.name  "skin-bot"
+          git config user.email "skin-bot@users.noreply.github.com"
+          git add README.md img .last-skin || true
+          git diff --cached --quiet && echo "no change" || {
+            git commit -m "manual switch: $(cat .last-skin)"
+            git push
+          }
+
