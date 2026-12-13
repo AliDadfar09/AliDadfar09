@@ -1,30 +1,17 @@
 name: Daily skin rotation
 on:
-  schedule: [{ cron: "23 0 * * *" }]        # 00:23 UTC daily
-  workflow_dispatch:
-    inputs:
-      mode:
-        description: "auto = today's pick | next = advance to the NEXT skin"
-        type: choice
-        options: [auto, next]
-        default: auto
-      template: { description: "Force a specific template id (optional)", required: false }
-      date:     { description: "Override date YYYY-MM-DD (optional)", required: false }
+  schedule: [{ cron: "23 0 * * *" }]        # 00:23 UTC every day
+  workflow_dispatch: {}                     # optional manual auto-run, no inputs
 permissions: { contents: write }
-concurrency: { group: daily-skin, cancel-in-progress: true }
+concurrency: { group: daily-skin }          # shared lock with skin-next.yml -> never race
 jobs:
   rotate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Rotate skin
-        run: |
-          ARGS=""
-          [ "${{ inputs.mode }}" = "next" ] && ARGS="$ARGS --next"
-          [ -n "${{ inputs.template }}" ] && ARGS="$ARGS --template ${{ inputs.template }}"
-          [ -n "${{ inputs.date }}" ]     && ARGS="$ARGS --date ${{ inputs.date }}"
-          python3 daily_skin.py $ARGS
+      - name: Rotate to today's pick
+        run: python3 daily_skin.py
       - name: Commit if changed
         run: |
           git config user.name  "skin-bot"
