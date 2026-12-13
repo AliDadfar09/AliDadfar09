@@ -1,0 +1,31 @@
+name: Daily skin rotation
+on:
+  schedule: [{ cron: "23 0 * * *" }]        # 00:23 UTC daily
+  workflow_dispatch:
+    inputs:
+      template: { description: "Force a template id (optional)", required: false }
+      date:     { description: "Override date YYYY-MM-DD (optional)", required: false }
+permissions: { contents: write }
+concurrency: { group: daily-skin, cancel-in-progress: true }
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rotate skin
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.template }}" ] && ARGS="$ARGS --template ${{ inputs.template }}"
+          [ -n "${{ inputs.date }}" ]     && ARGS="$ARGS --date ${{ inputs.date }}"
+          python3 daily_skin.py $ARGS
+      - name: Commit if changed
+        run: |
+          git config user.name  "skin-bot"
+          git config user.email "skin-bot@users.noreply.github.com"
+          git add README.md img .last-skin || true
+          git diff --cached --quiet && echo "no change" || {
+            git commit -m "daily skin: $(cat .last-skin)"
+            git push
+          }
+
