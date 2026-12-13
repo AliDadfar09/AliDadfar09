@@ -1,17 +1,5 @@
 #!/usr/bin/env python3
-"""Daily skin rotator for a GitSkins profile README. Stdlib only.
-
-Picks one template per day (deterministic date-hash), self-hosts its section
-images clean (runner UA = no camo watermark), rewrites README.md to relative
-paths, records the pick in .last-skin so consecutive days never repeat.
-
-Usage:
-  python3 daily_skin.py                    # today's skin
-  python3 daily_skin.py --date 2026-12-20  # specific date (deterministic)
-  python3 daily_skin.py --template wow     # force a template
-  python3 daily_skin.py --interval weekly  # ISO-week granularity
-  python3 daily_skin.py --list             # available skin ids
-"""
+"""Daily skin rotator for a GitSkins profile README. Stdlib only."""
 import argparse, datetime as dt, hashlib, os, re, shutil, sys, urllib.request
 
 ROOT      = os.path.dirname(os.path.abspath(__file__))
@@ -56,7 +44,7 @@ def download(url, dest):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--date"); ap.add_argument("--template")
+    ap.add_argument("--date"); ap.add_argument("--template"); ap.add_argument("--next", action="store_true")
     ap.add_argument("--interval", choices=["daily", "weekly"], default="daily")
     ap.add_argument("--list", action="store_true"); ap.add_argument("--no-prune", action="store_true")
     a = ap.parse_args()
@@ -70,7 +58,12 @@ def main():
     key  = f"{today.isoformat()}" if a.interval == "daily" else f"{iso.year}-W{iso.week:02d}"
 
     last = open(LAST_FILE).read().strip() if os.path.exists(LAST_FILE) else None
-    tid  = a.template or pick(ids, key, last)
+    if a.next and last in ids:             # manual switch: next skin after the current one
+        tid = ids[(ids.index(last) + 1) % len(ids)]
+    elif a.template:                       # jump straight to a named template
+        tid = a.template
+    else:                                  # deterministic daily pick (skips yesterday's)
+        tid = pick(ids, key, last)
     if tid not in ids: sys.exit(f"unknown template {tid}")
 
     md = open(os.path.join(SKINS, f"{tid}.md")).read()
@@ -99,3 +92,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
