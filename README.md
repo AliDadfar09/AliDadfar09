@@ -1,59 +1,40 @@
+## Interface engineer
+
 <div align="center">
 
-<sub>VOL. 2026 · No. 106 · github.com/alidadfar09</sub>
+<p align="center">
+  <img src="img/frontend/hero_avatar-https-3A-2F-2Favatars.githubusercontent.com-2Fu-2F141346902-3Fu-3Da8.svg" alt="alidadfar09 hero visual" />
+</p>
 
-# The Ali Ahmad Dadfar Times
-
-<sub><b>PRODUCT-MINDED DEVELOPER</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
+<p><b>Product-minded developer</b></p>
 
 </div>
 
----
-
-**2** public repositories, **0** stars, **106** contributions in the last year, a longest streak of **4** days and **0** followers.
-
-<table>
-<tr>
-<td width="44%" valign="top">
-
-### Top stories
-
-<b><a href="https://github.com/AliDadfar09/homebrew-waveproof">homebrew-waveproof</a></b> · ★ 0<br/><sub>Homebrew tap for WaveProof</sub><br/><br/>
-<a href="https://github.com/AliDadfar09/WaveProof">WaveProof</a> · ★ 0<br/><sub>A native macOS media converter built on FFmpeg, with disclosed transformations and verified outputs.</sub>
-
-</td>
-<td width="28%" valign="top">
-
-### By the numbers
-
-Repositories: <b>2</b><br/>
-Stars: <b>0</b><br/>
-Contributions: <b>106</b><br/>
-Longest streak: <b>4 days</b><br/>
-Followers: <b>0</b>
-
-</td>
-<td width="28%" valign="top">
-
-### Languages
-
-Swift · 97%<br/>
-Shell · 3%
-
-</td>
-</tr>
-</table>
-
-### Editorial
+## How I work
 
 > AI &amp; Software Developer | Multi-Agent Systems • Local AI • Automation • System Architecture.
 
-### Activity forecast
+- 👥 **0** followers · **0** following
+
+*Small, useful work over vague claims.*
+
+## Selected interfaces
+
+<table>
+<tr><td width="32%"><b><a href="https://github.com/AliDadfar09/homebrew-waveproof">homebrew-waveproof</a></b></td><td>Homebrew tap for WaveProof<br/><sub>Ruby · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/AliDadfar09/WaveProof">WaveProof</a></b></td><td>A native macOS media converter built on FFmpeg, with disclosed transformations and verified outputs.<br/><sub>Swift · 0 stars</sub></td></tr>
+</table>
+
+## Frontend toolkit
+
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+
+## Let’s build something
 
 <p align="center">
-  <img src="img/front-page/heatmap_theme-github-dark_username-alidadfar09.svg" alt="alidadfar09 contribution activity" />
+  <img src="img/frontend/social_avatar-https-3A-2F-2Favatars.githubusercontent.com-2Fu-2F141346902-3Fu-3D.svg" alt="alidadfar09 social visual" />
 </p>
 
----
+<a href="https://github.com/alidadfar09">GitHub</a>
 
-<div align="center"><sub>CLASSIFIEDS · <a href="https://github.com/alidadfar09">GitHub</a> · Printed with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></div>
+<p align="center"><sub>Ali Ahmad Dadfar · Frontend profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
