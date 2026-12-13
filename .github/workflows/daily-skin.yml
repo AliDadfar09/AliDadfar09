@@ -3,7 +3,12 @@ on:
   schedule: [{ cron: "23 0 * * *" }]        # 00:23 UTC daily
   workflow_dispatch:
     inputs:
-      template: { description: "Force a template id (optional)", required: false }
+      mode:
+        description: "auto = today's pick | next = advance to the NEXT skin"
+        type: choice
+        options: [auto, next]
+        default: auto
+      template: { description: "Force a specific template id (optional)", required: false }
       date:     { description: "Override date YYYY-MM-DD (optional)", required: false }
 permissions: { contents: write }
 concurrency: { group: daily-skin, cancel-in-progress: true }
@@ -16,6 +21,7 @@ jobs:
       - name: Rotate skin
         run: |
           ARGS=""
+          [ "${{ inputs.mode }}" = "next" ] && ARGS="$ARGS --next"
           [ -n "${{ inputs.template }}" ] && ARGS="$ARGS --template ${{ inputs.template }}"
           [ -n "${{ inputs.date }}" ]     && ARGS="$ARGS --date ${{ inputs.date }}"
           python3 daily_skin.py $ARGS
