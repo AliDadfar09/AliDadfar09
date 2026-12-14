@@ -1,40 +1,40 @@
-## Interface engineer
-
 <div align="center">
 
-<p align="center">
-  <img src="img/frontend/hero_avatar-https-3A-2F-2Favatars.githubusercontent.com-2Fu-2F141346902-3Fu-3Da8.svg" alt="alidadfar09 hero visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="img/glass-neofetch/glass-neofetch_amp-avatar-https-3A-2F-2Favatars.githubusercontent.com-2Fu-2F1413.svg" />
+  <img src="img/glass-neofetch/glass-neofetch_amp-avatar-https-3A-2F-2Favatars.githubusercontent.com-2Fu-2F1413.svg" width="100%" alt="Ali Ahmad Dadfar: neofetch-style profile card" />
+</picture>
 
-<p><b>Product-minded developer</b></p>
+<p><a href="https://github.com/alidadfar09">GitHub</a></p>
 
 </div>
 
-## How I work
-
-> AI &amp; Software Developer | Multi-Agent Systems • Local AI • Automation • System Architecture.
-
-- 👥 **0** followers · **0** following
-
-*Small, useful work over vague claims.*
-
-## Selected interfaces
+## Projects
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/AliDadfar09/homebrew-waveproof">homebrew-waveproof</a></b></td><td>Homebrew tap for WaveProof<br/><sub>Ruby · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/AliDadfar09/WaveProof">WaveProof</a></b></td><td>A native macOS media converter built on FFmpeg, with disclosed transformations and verified outputs.<br/><sub>Swift · 0 stars</sub></td></tr>
+<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th><th align="right">Stars</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/AliDadfar09/homebrew-waveproof">homebrew-waveproof</a></td><td align="left">Homebrew tap for WaveProof</td><td align="left">Ruby</td><td align="right">0</td></tr>
+<tr><td align="left"><a href="https://github.com/AliDadfar09/WaveProof">WaveProof</a></td><td align="left">A native macOS media converter built on FFmpeg, with disclosed transformations and verified outputs</td><td align="left">Swift</td><td align="right">0</td></tr>
+</tbody>
 </table>
 
-## Frontend toolkit
+## Tools
 
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+<p><img src="https://skillicons.dev/icons?i=swift,bash,ruby&theme=dark" alt="Swift, Shell, Ruby" /></p>
 
-## Let’s build something
+## GitHub activity
 
-<p align="center">
-  <img src="img/frontend/social_avatar-https-3A-2F-2Favatars.githubusercontent.com-2Fu-2F141346902-3Fu-3D.svg" alt="alidadfar09 social visual" />
-</p>
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">106</td><td align="right">0 days</td><td align="right">4 days</td><td align="right">0</td><td align="right">2</td></tr>
+</tbody>
+</table>
 
-<a href="https://github.com/alidadfar09">GitHub</a>
+<sub>Top languages</sub><br />
+<b>Swift</b> 97% &nbsp;·&nbsp; <b>Shell</b> 3%
 
-<p align="center"><sub>Ali Ahmad Dadfar · Frontend profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+---
+
+<sub>Glass Neofetch · light and dark follow your GitHub theme · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
